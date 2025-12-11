@@ -1,0 +1,13 @@
+<h2>Students List</h2>
+
+<div *ngIf="students.length === 0">
+  No students found.
+</div>
+
+<div *ngFor="let s of students" class="student-card">
+  <h3>{{ s.name }}</h3>
+  <p><strong>Class:</strong> {{ s.class }}</p>
+  <p><strong>Gender:</strong> {{ s.gender }}</p>
+  <p><strong>Hobby:</strong> {{ s.hasHobby ? (s.hobby || 'No hobby') : 'No hobby' }}</p>
+  <p><strong>Favorite Subject:</strong> {{ s.favoriteSubject || 'Not specified' }}</p>
+</div>

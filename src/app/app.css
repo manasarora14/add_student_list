@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #f4f4f4;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.sidebar a {
+  margin-bottom: 0.75rem;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+.sidebar a:hover {
+  color: #007bff;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 1rem;
+  background-color: #ffffff;
+  overflow-y: auto;
+}
